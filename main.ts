@@ -21,7 +21,6 @@ process.stdout.write(JSON.stringify(cleaned));
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true, mode: 0o755 });
-chmodSync(outDir, 0o755);
 const outFile = join(outDir, "entry.txt");
 writeFileSync(outFile, entry, { encoding: "utf8", mode: 0o644 });
 chmodSync(outFile, 0o644);
